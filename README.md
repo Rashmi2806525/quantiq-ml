@@ -1,5 +1,7 @@
 \# QuantIQ: Buy/Sell/Hold Signal Dashboard
 
+**Live demo:** https://quantiq-ml-dhjhfrsmownqtb4ekk8gnf.streamlit.app/
+
 
 
 Reliance Industries (NSE) ke stock data se Buy/Sell/Hold signal predict karne wala ML project.
